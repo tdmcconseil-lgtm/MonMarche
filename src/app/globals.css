@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fond: #fbf7f0;
+  --color-creme: #f1e4cc;
+  --color-sable: #efe7da;
+  --color-bord: #e8dfd2;
+  --color-encre: #2b2622;
+  --color-gris: #5e554c;
+  --color-vert: #2f6b3f;
+  --color-vert-clair: #eaf2e6;
+  --color-brique: #a3401f;
+  --color-orange-clair: #f6e3cf;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-titre: var(--font-fraunces), Georgia, serif;
+}
+
+body {
+  background: var(--color-fond);
+  color: var(--color-encre);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-titre);
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-xl bg-vert px-4 font-semibold text-white disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-secondaire {
+    @apply inline-flex min-h-11 items-center justify-center rounded-xl border-[1.5px] border-vert bg-white px-4 font-semibold text-vert;
+  }
+  .btn-danger {
+    @apply inline-flex min-h-10 items-center justify-center rounded-xl border-[1.5px] border-brique bg-white px-3 text-sm font-semibold text-brique;
+  }
+  .champ {
+    @apply h-11 w-full rounded-lg border border-[#d9cdbd] bg-white px-3 text-[15px];
+  }
+  .etiquette {
+    @apply mb-1 block text-sm font-semibold text-gris;
+  }
+  .carte {
+    @apply rounded-2xl border border-bord bg-white p-4;
+  }
+  .pastille {
+    @apply inline-block rounded-full px-2 py-0.5 text-xs font-semibold whitespace-nowrap;
+  }
+}
